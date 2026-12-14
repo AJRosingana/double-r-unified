@@ -1,0 +1,6 @@
+{
+  "name": "Double R Bifocal Refractal Engine",
+  "description": "Lightweight interactive HTML5/Canvas optical compute prototype combining a 26-cubie systolic Rubik's refractal matrix, Franklin bifocal parallax, Lüscher chromostereopsis, and Double R Double Diamond Avionics acoustic instrumentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
